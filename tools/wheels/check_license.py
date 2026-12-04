@@ -19,7 +19,8 @@ def main():
     distinfo_path = next(iter(sitepkgs.glob("scipy-*.dist-info")))
 
     # Check license text
-    license_txt = distinfo_path / "licences" / "LICENSE.txt"
+    print(distinfo_path)
+    license_txt = distinfo_path / "licenses" / "LICENSE.txt"
     with open(license_txt, encoding="utf-8") as f:
         text = f.read()
 
@@ -28,7 +29,7 @@ def main():
         assert "libscipy_openblas*" in text             # bundled openblas
         assert "Libgfortran is free software" in text   # bundled gfortran
     except AssertionError:
-        print("Doesn't seem to contain scipy license")
+        print("Wheel doesn't contain contain the scipy license")
         sys.exit(1)
 
     if sys.platform == "win32" and not check_windows_text(text):
@@ -40,19 +41,19 @@ def main():
         sys.exit(1)
 
     try:
-        dir_path = distinfo_path / "licences" / "LICENSES"
+        dir_path = distinfo_path / "licenses" / "LICENSES"
         assert dir_path.is_dir()
-        dir_path = distinfo_path / "licences" / "LICENSES" / "subprojects"
+        dir_path = distinfo_path / "licenses" / "subprojects"
         assert dir_path.is_dir()
     except AssertionError:
         print(f"Bundled LICENSES directory does not exist: {dir_path}")
         sys.exit(1)
 
     try:
-        readme_path = distinfo_path / "licences" / "LICENSES" / "README.txt"
+        readme_path = distinfo_path / "licenses" / "LICENSES" / "README.txt"
         assert readme_path.is_file()
     except AssertionError:
-        print(f"Bundled license directory does not exist: {dir_path}")
+        print(f"Bundled license file does not exist: {readme_path}")
         sys.exit(1)
 
     sys.exit(0)
