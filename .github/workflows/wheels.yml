@@ -5,7 +5,7 @@ env:
   # to build wheels. This is normally set to `main` in the main branch of this
   # repo, and to a tag name (e.g., `v2.3.2`) on a release branch.
   SOURCE_REF_TO_BUILD: main
-  UV_VERSION: "0.13.10"
+  UV_VERSION: "0.13.13"
   UV_HASH: "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
   # version of clang-cl to install on Windows via choco, see
   # https://community.chocolatey.org/packages/llvm
