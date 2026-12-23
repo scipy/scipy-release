@@ -31,7 +31,7 @@ on:
   workflow_dispatch:
     inputs:
       environment:
-        description: Which PyPI environment to upload to, if any
+        description: "PyPI target ('none' uploads nightlies only on main)"
         required: true
         type: choice
         options: ["none", "testpypi", "pypi"]
@@ -210,10 +210,13 @@ jobs:
           name: ${{ matrix.python }}-${{ matrix.buildplat[1] }}-${{ matrix.buildplat[2] }}-${{ matrix.buildplat[3] }}-${{ matrix.buildplat[4] }}
 
 # -------------------------------------------------------------------------------------
-  # Should we upload to nightly. We do this on a scheduled run, or a workflow dispatch with environment 'none'
   nightly_upload:
     runs-on: ubuntu-latest
-    if: github.repository == 'scipy/scipy-release' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.environment == 'none'))
+    if: >-
+      github.repository == 'scipy/scipy-release' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_dispatch' && github.event.inputs.environment == 'none'))
     needs: [build_wheels]
 
     steps:
