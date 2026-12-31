@@ -8,7 +8,7 @@ resolution-markers = [
 
 [options]
 exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
-exclude-newer-span = "P7D"
+exclude-newer-span = "P4D"
 
 [[package]]
 name = "beniget"
@@ -531,22 +531,23 @@ wheels = [
 
 [[package]]
 name = "scipy-openblas32"
-version = "0.3.34.237.2"
+version = "0.3.34.481.8"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2b/df/e85ae76e5e892be440e549ed670a7ef7cb5a1c55944fa7cfe6012677e4ee/scipy_openblas32-0.3.34.237.2-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:f40c15a3dc64f62e448d556280a9bec75d0aa896b013335c40fc5d8e36805a3c", size = 7863679, upload-time = "2026-10-17T17:08:20.72Z" },
-    { url = "https://files.pythonhosted.org/packages/b5/13/3810e320c6034da8cdffccdcf03053b0d4d2e96e03b09b2d92a8bca515b8/scipy_openblas32-0.3.34.237.2-py3-none-macosx_11_0_arm64.whl", hash = "sha256:73de1c573047a20c58b8d231ff132c852072dd2c13f5774af8387851880bf3fd", size = 5528216, upload-time = "2026-10-17T17:08:22.544Z" },
-    { url = "https://files.pythonhosted.org/packages/fb/2d/1c336d4e0147f22e25533d4203e182f4880812bc141bc3e7b192df0e8ed1/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e9333f3eeb0007e1ec845656dcd8e0886733f26754ba39475145b7601d35a78c", size = 8924277, upload-time = "2026-10-17T17:08:24.084Z" },
-    { url = "https://files.pythonhosted.org/packages/39/f8/01856b15bf688b1cee95a1bf64d36838d34ad7071a5c80c7ba7c83e0aacd/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_i686.manylinux_2_28_i686.whl", hash = "sha256:9ad07bef04e3a454d2d48201f6db65fe9a75987ccc4ee0fbaf2e41df2895e5fa", size = 5994139, upload-time = "2026-10-17T17:08:26.144Z" },
-    { url = "https://files.pythonhosted.org/packages/a6/38/d47319daf298885cc8bf56e41065d91d041a103cc5d92aea4741d8a9a816/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:6294ee0b699114caf43ae4605cc339b63f3dde16d76bba5d0eae4afd7eba1eea", size = 8440875, upload-time = "2026-10-17T17:08:27.847Z" },
-    { url = "https://files.pythonhosted.org/packages/89/d1/7c9d9e3c0fd38959b576dfaf6be18c918578d9b6f78bfac756feb2b196f1/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:24d70d11321c35799fe6dc3035a71d0cd238ef97ef9d070b939d05554507e321", size = 6487224, upload-time = "2026-10-17T17:08:29.993Z" },
-    { url = "https://files.pythonhosted.org/packages/9b/d1/572496a43609f60f2ec87a7eef43ebd251b5b0e504ae8f9f2afe9a0a847d/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cbc3e70f64c068be1137395d462aeb57ffd368d81196c2b10d9c5f448d4528a9", size = 7755751, upload-time = "2026-10-17T17:08:31.833Z" },
-    { url = "https://files.pythonhosted.org/packages/fc/cd/0cb2c80017f85322249fae34142d5aa3157db97eadf59c04432d74aba7b8/scipy_openblas32-0.3.34.237.2-py3-none-manylinux_2_38_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:201563a65f4fc13f7bdfb541a952bab3fc09c948606a1dd811ad2d5af4c1224c", size = 5479425, upload-time = "2026-10-17T17:08:33.466Z" },
-    { url = "https://files.pythonhosted.org/packages/74/d5/f9358b411de46fbe62308c0112cd7987de24dc4a1df09fbc0a796f648bd4/scipy_openblas32-0.3.34.237.2-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:f6f2b549ca1ee573b10550750387cc25231699f93d577d7622baa495e272ce19", size = 9059595, upload-time = "2026-10-17T17:08:35.282Z" },
-    { url = "https://files.pythonhosted.org/packages/dc/62/08defbc1f4cf6fa296f008c7d2925ca4d2be1f24c3be36beb32e4761ab2f/scipy_openblas32-0.3.34.237.2-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:52947dc7dd963786418306eb07a64ff4ac162535257d5084f88ae31806eab9cc", size = 7981065, upload-time = "2026-10-17T17:08:37.108Z" },
-    { url = "https://files.pythonhosted.org/packages/54/cb/4fc91b2ddb2f098b7b1644c3e0651cd656affd1a15bb66bbc09396d35cd2/scipy_openblas32-0.3.34.237.2-py3-none-win32.whl", hash = "sha256:5a4741c814a3d90afbd42650b763a33c359a94294f7147ec5e6609e5d8b91548", size = 5638700, upload-time = "2026-10-17T17:08:38.976Z" },
-    { url = "https://files.pythonhosted.org/packages/71/1e/90cff9dea1abe310a2e1c783d2a2b681379a93a11aa7783862393bbc3e85/scipy_openblas32-0.3.34.237.2-py3-none-win_amd64.whl", hash = "sha256:a36f1f23fcd9c27cdfd5b4b1c02fe663d3008ef9e88c26edb65d276115c6541c", size = 7160563, upload-time = "2026-10-17T17:08:40.802Z" },
-    { url = "https://files.pythonhosted.org/packages/9d/fe/d36000b14002c63ae4dd3fb3727af4711e3a193b93a62e1eae0aaeea3173/scipy_openblas32-0.3.34.237.2-py3-none-win_arm64.whl", hash = "sha256:5aea42ea6137baa5d1346e2f4d1bfe529c5ab07e9486d93b9cb1209a449c5522", size = 5178043, upload-time = "2026-10-17T17:08:42.59Z" },
+    { url = "https://files.pythonhosted.org/packages/68/14/600c0e4cf640096108f3043fc277f8f317b9992d5f4112d92c93687396e8/scipy_openblas32-0.3.34.481.8-py3-none-android_24_arm64_v8a.whl", hash = "sha256:66257bf9d454edd986c7523ef1cc1e8540581f044b66bbd68c2c1aea26cd5d72", size = 5210963, upload-time = "2026-12-24T21:15:34.848Z" },
+    { url = "https://files.pythonhosted.org/packages/61/e8/e1b6f1fc8109fe73b052350e62cf1b54a66591ac45ff5b2e69410edc32e0/scipy_openblas32-0.3.34.481.8-py3-none-android_24_x86_64.whl", hash = "sha256:dade8ba4b1a959cbfc291a01038975f1a4e31bbd5982d1d54c68fc0310dd5f3c", size = 6032693, upload-time = "2026-12-24T21:15:36.952Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/9d/232af9317cc3de51d2cd6a2d71f3062f30f2c01f36c9639fb5332dc27afa/scipy_openblas32-0.3.34.481.8-py3-none-macosx_10_13_x86_64.whl", hash = "sha256:feb263d1f95a4c70342b844a6e5664425f1b9642ee332fceaceb8db0e8540899", size = 8017968, upload-time = "2026-12-24T21:15:38.595Z" },
+    { url = "https://files.pythonhosted.org/packages/cc/6a/0ce098331d228ce67621347766109e3fc34fb79eb49ff3e7098161b11333/scipy_openblas32-0.3.34.481.8-py3-none-macosx_11_0_arm64.whl", hash = "sha256:5f3cedc54e1ff88131a0d2756799f0ba93cf249dedea19ad4a3907fd3a0b685e", size = 5770125, upload-time = "2026-12-24T21:15:40.214Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/d2/22aeff12ca81ce3e1d4927dc3b2e7fc09523f077b0a5c3bc4b6d9352e836/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:af9132d200ce89868e09c15d73ec941f85fab6dca44e533b1be1c2248e139558", size = 9148355, upload-time = "2026-12-24T21:15:42.081Z" },
+    { url = "https://files.pythonhosted.org/packages/88/fd/936c3873d0e48221e53963ebad9072f88ff4eb040301693af4e09b68e7a5/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_27_i686.manylinux_2_28_i686.whl", hash = "sha256:8829d51084fb0a8bff486945fdc44f604def8d02aa246ff449d56ca891df598b", size = 6063347, upload-time = "2026-12-24T21:15:44.225Z" },
+    { url = "https://files.pythonhosted.org/packages/10/a7/dede4aabd3e590b90e3d0ad5f9a4f8f13c5be680cfb5be2164e109e893d2/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_27_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:5fb01b3ded46c34838aa08e1ae03ecf5cafad9e1ac422ff95ed14f2f61ef07a9", size = 8873641, upload-time = "2026-12-24T21:15:46.168Z" },
+    { url = "https://files.pythonhosted.org/packages/39/48/c0f48ede3de1c58f3a5ab66da55d9e2d3d748b4ad78f5318200359346b95/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:8955d27fc6be373842ad304d9649b5900f99ab4368e963cdee507a1596b08b5b", size = 6559854, upload-time = "2026-12-24T21:15:48.152Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/6a/e94710642366bbc772da948914a29f27c54402175d57105ce6b85e76ed38/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b4001180d73ecec8b787857ed6116286ea6b078f51bb5ea1812c3009376a4981", size = 7885307, upload-time = "2026-12-24T21:15:49.873Z" },
+    { url = "https://files.pythonhosted.org/packages/6a/f5/f6280ffbd8efa47e4d97ddbea2dabcd45657f29542feab207f1161f42b04/scipy_openblas32-0.3.34.481.8-py3-none-manylinux_2_38_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:c8a8fe40f24485cf350014a5a41e0a848ee55fad144d599dc980b4c863a0e18c", size = 5609835, upload-time = "2026-12-24T21:15:51.418Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/e9/1b5a1f39bb5305482c693b6bc7940f62ef142db61db1b074716029b96168/scipy_openblas32-0.3.34.481.8-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:8a63a54746a411713667b6beed30111fec8665f05fe56f46e18e39c059e265af", size = 9282554, upload-time = "2026-12-24T21:15:53.218Z" },
+    { url = "https://files.pythonhosted.org/packages/17/d2/3032465010ad9f01c552705b9100157bb6412798e75b972b948b5ba19039/scipy_openblas32-0.3.34.481.8-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:172af8af87cb236e83bd558ae936223ff9f9665463c61f97a271c403a903518e", size = 8109754, upload-time = "2026-12-24T21:15:55.285Z" },
+    { url = "https://files.pythonhosted.org/packages/09/a8/c30f84d0483c9c64e6ac5043f29a651634a6d54a82ac12fadb5df2b52bb1/scipy_openblas32-0.3.34.481.8-py3-none-win_amd64.whl", hash = "sha256:001423c651ad6291bf1c75ac3d69533323e2190d65b897eedc722e6c03b82d5a", size = 8100622, upload-time = "2026-12-24T21:15:56.961Z" },
+    { url = "https://files.pythonhosted.org/packages/86/59/97f45115da76ac4cc4db055142e513e74b00f6b184dbe40776a13dc83fc7/scipy_openblas32-0.3.34.481.8-py3-none-win_arm64.whl", hash = "sha256:354ab7f142f2f6314177b463b3baa5b2a592a84e10508a10a2867dd69421d5dc", size = 5269333, upload-time = "2026-12-24T21:15:58.609Z" },
 ]
 
 [[package]]
@@ -587,7 +588,7 @@ build = [
 ]
 openblas32 = [
     { name = "pkgconf", marker = "sys_platform == 'win32'", specifier = "==3.0.7.post0" },
-    { name = "scipy-openblas32", specifier = "==0.3.34.237.2" },
+    { name = "scipy-openblas32", specifier = "==0.3.34.481.8" },
 ]
 test-core = [
     { name = "pooch" },
